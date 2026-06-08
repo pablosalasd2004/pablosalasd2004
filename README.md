@@ -10,5 +10,5 @@ Computer Science student at [PUC Chile](https://www.uc.cl), building open-source
 
 ## Connect
 
-- Email: rsalasc@uc.cl
+- Email: psalasd@uc.cl
 - Instagram: [@_pablosalasd](https://www.instagram.com/_pablosalasd)
